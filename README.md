@@ -25,10 +25,12 @@ abstract class Vehicle {
 
 class Car {
     - insuranceRate: double
+    + calculateRentalCost(days: int): double
 }
 
 class Motorcycle {
     - discountRate: double
+    + calculateRentalCost(days: int): double
 }
 
 class Rental {
